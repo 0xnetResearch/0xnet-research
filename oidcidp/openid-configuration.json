@@ -1,0 +1,32 @@
+{
+ "issuer": "https://0xnetresearch.github.io/0xnet-research/oidcidp",
+ "jwks_uri": "https://0xnetresearch.github.io/0xnet-research/oidcidp/jwks.json",
+ "authorization_endpoint": "https://0xnetresearch.github.io/0xnet-research/oidcidp/auth",
+ "token_endpoint": "https://0xnetresearch.github.io/0xnet-research/oidcidp/token",
+ "userinfo_endpoint": "https://0xnetresearch.github.io/0xnet-research/oidcidp/userinfo",
+ "response_types_supported": [
+  "code",
+  "id_token",
+  "token id_token"
+ ],
+ "subject_types_supported": [
+  "public"
+ ],
+ "id_token_signing_alg_values_supported": [
+  "RS256"
+ ],
+ "scopes_supported": [
+  "openid",
+  "email",
+  "profile"
+ ],
+ "claims_supported": [
+  "sub",
+  "sysID",
+  "email",
+  "iss",
+  "aud",
+  "exp",
+  "iat"
+ ]
+}
