@@ -1,0 +1,12 @@
+{
+ "keys": [
+  {
+   "kty": "RSA",
+   "use": "sig",
+   "alg": "RS256",
+   "kid": "0xnet-idp-1",
+   "n": "mmqghLWP5J3lE2g7UEDLCkc-LSvgWnE0SFTXYGkGZhsk7kxzv_Pt2bAlOCW4c4l77e0jIpkipkqrG5XdIZFIFPhw3zCEP6K_XtLATlnDCQ6hPhcMQ665DyJZWJIBtofGlktrOHsWQFbIB8PL7bUfHkbO_wKS9bghbtIfWKiw5-vufSjT8ngEskGNAUH8UBcoNkxLMUw2_c44lj5yrr2X7e2NFKEgMBoY5JsvBOY2isYAcXx0KPmqKvtsevKpUdFYe_nx9P6J1U8RpJrw4xkYHiYx-orqiCUukyrjmCc30j1g5WGhk-uAN75c4Ai9jz_OfYaeQEGKPfBtYnEjROQWEQ",
+   "e": "AQAB"
+  }
+ ]
+}
